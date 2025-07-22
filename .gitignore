@@ -1,0 +1,22 @@
+# ─ Python ─────
+__pycache__/
+*.py[cod]
+
+# ─ Conda / venv ───
+.env
+.conda/
+env/
+.venv/
+
+# ─ Build / Dist ──
+dist/
+build/
+*.egg-info/
+
+# ─ IDE ─────────
+.vscode/
+.idea/
+
+# ─ Logs ────────
+logs/
+*.log
