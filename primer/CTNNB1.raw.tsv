@@ -1,0 +1,12 @@
+seq_id	mode	pair_id	left_ok_start	left_ok_len	right_ok_start	right_ok_len	status	pair_index	product_size	pair_penalty	left_seq	left_start	left_len	left_tm	left_gc	right_seq	right_start	right_len	right_tm	right_gc	any_th	end_th	explain
+CTNNB1	include	conswin_1					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+CTNNB1	include	conswin_2					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+CTNNB1	include	conswin_3					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+CTNNB1	include	conswin_4					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+CTNNB1	include	conswin_5					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+CTNNB1	include	conswin_6					OK	0	115	0.4259795807888622	TGATGGAGTTGGACATGGCC	227	20	60.03418608094097	55.0	GAAGGAGCTGTGGTAGTGGC	341	20	60.39179349984789	60.0	0.0	0.0	considered 2070, GC content failed 113, low tm 441, high tm 621, high end compl 2, high hairpin stability 9, ok 884
+CTNNB1	include	conswin_6					OK	1	99	0.429959176008083	GGCCATGGAACCAGACAGAA	243	20	59.96183432383981	55.0	GAAGGAGCTGTGGTAGTGGC	341	20	60.39179349984789	60.0	12.978737919341143	12.978737919341143	considered 2070, GC content failed 113, low tm 441, high tm 621, high end compl 2, high hairpin stability 9, ok 884
+CTNNB1	include	conswin_6					OK	2	91	0.5708111841299228	AACCAGACAGAAAAGCGGCT	251	20	60.17901768428203	50.0	GAAGGAGCTGTGGTAGTGGC	341	20	60.39179349984789	60.0	0.0	0.0	considered 2070, GC content failed 113, low tm 441, high tm 621, high end compl 2, high hairpin stability 9, ok 884
+CTNNB1	include	conswin_6					OK	3	92	0.6303463205927073	GAACCAGACAGAAAAGCGGC	250	20	59.761447179255185	55.0	GAAGGAGCTGTGGTAGTGGC	341	20	60.39179349984789	60.0	0.0	0.0	considered 2070, GC content failed 113, low tm 441, high tm 621, high end compl 2, high hairpin stability 9, ok 884
+CTNNB1	include	conswin_6					OK	4	114	1.1617533008438272	TGATGGAGTTGGACATGGCC	227	20	60.03418608094097	55.0	AAGGAGCTGTGGTAGTGGCA	340	20	61.12756721990286	55.0	0.0	0.0	considered 2070, GC content failed 113, low tm 441, high tm 621, high end compl 2, high hairpin stability 9, ok 884
+CTNNB1	include	conswin_7					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE

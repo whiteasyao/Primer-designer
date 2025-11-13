@@ -1,0 +1,4 @@
+[remote_blast] Processing /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/CALR.fasta -> blast/CALR.xml
+[remote_blast] Sequence length: 600 bp
+[remote_blast] cache hit
+[remote_blast] XML written to blast/CALR.xml

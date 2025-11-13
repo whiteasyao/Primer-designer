@@ -1,0 +1,20 @@
+# envs/biopy.yaml  ── remote BLAST & specificity 规则共用
+name: primer_biopy          # 前缀目录名，随意；Snakemake 会自动 hash
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # ── 基础 ───────────────────────────────────────────────
+  - python =3.11            # 与其他 env 保持一致
+  # ── 核心功能 ───────────────────────────────────────────
+  - biopython               # 提供 Bio.Blast.NCBIWWW / Entrez
+  - requests                # Biopython 依赖对 HTTP 的调用
+  # ── 辅助库（脚本用到） ─────────────────────────────────
+  - click                   # CLI 包装层
+  - tenacity                # @retry 指数退避
+  - diskcache               # 本地 XML 缓存 (~/.cache/primer_remote_blast)
+  - pyyaml                  # specificity 脚本若要解析 YAML（可选）
+  # ── 运行时工具 ─────────────────────────────────────────
+  - tqdm                    # 如想在 future 版本加进度条，可提前放进来
+  # （不含 snakemake / pyqt —— GUI 与调度器在宿主环境执行）
+

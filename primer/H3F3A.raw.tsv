@@ -1,0 +1,10 @@
+seq_id	mode	pair_id	left_ok_start	left_ok_len	right_ok_start	right_ok_len	status	pair_index	product_size	pair_penalty	left_seq	left_start	left_len	left_tm	left_gc	right_seq	right_start	right_len	right_tm	right_gc	any_th	end_th	explain
+H3F3A	include	conswin_1					NO_PRIMER_FOUND																considered 30, GC content failed 30, ok 0
+H3F3A	include	conswin_2					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+H3F3A	include	conswin_3					OK	0	127	1.5900507212749062	GTCTCTGTACCATGGCTCGT	218	20	59.181704190446055	55.0	GGTTTCTTCACCCCTCCAGT	344	20	59.22824508827904	55.0	0.0	0.0	considered 830, GC content failed 25, low tm 151, high tm 369, high hairpin stability 60, ok 225
+H3F3A	include	conswin_3					OK	1	127	2.793950033421652	GTCTCTGTACCATGGCTCGTA	218	21	58.97780487829931	52.38095238095238	GGTTTCTTCACCCCTCCAGT	344	20	59.22824508827904	55.0	0.0	0.0	considered 830, GC content failed 25, low tm 151, high tm 369, high hairpin stability 60, ok 225
+H3F3A	include	conswin_3					OK	2	127	2.8012536962080503	GTCTCTGTACCATGGCTCGT	218	20	59.181704190446055	55.0	GGTTTCTTCACCCCTCCAGTA	344	21	59.017042113345894	52.38095238095238	0.0	0.0	considered 830, GC content failed 25, low tm 151, high tm 369, high hairpin stability 60, ok 225
+H3F3A	include	conswin_3					OK	3	127	2.8453956791112773	GTCTCTGTACCATGGCTCGT	218	20	59.181704190446055	55.0	GGTTTCTTCACCCCTCCAGTAG	344	22	60.02709986955733	54.54545454545455	0.0	0.0	considered 830, GC content failed 25, low tm 151, high tm 369, high hairpin stability 60, ok 225
+H3F3A	include	conswin_3					OK	4	113	2.8556630480069884	GTCTCTGTACCATGGCTCGT	218	20	59.181704190446055	55.0	TCCAGTAGAGGGCGCACT	330	18	59.962632761546956	61.111111111111114	0.0	0.0	considered 830, GC content failed 25, low tm 151, high tm 369, high hairpin stability 60, ok 225
+H3F3A	include	conswin_4					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+H3F3A	include	conswin_5					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE

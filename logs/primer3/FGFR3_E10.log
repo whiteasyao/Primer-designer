@@ -1,0 +1,4 @@
+/mnt/c/Users/17518/PycharmProjects/primer_designer/.snakemake/conda/310af47ee0e4b427c07e58e9cc8e629e_/lib/python3.11/site-packages/primer3/bindings.py:581: UserWarning: Function deprecated please use "design_primers" instead
+  warnings.warn('Function deprecated please use "design_primers" instead')
+[primer3] Excel output saved to: primer/FGFR3_E10.raw.xlsx
+[primer3] legacy flow done → primer/FGFR3_E10.raw.tsv

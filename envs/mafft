@@ -1,0 +1,12 @@
+name: primer_mafft
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python =3.11
+  - mafft                # 多线程 MAFFT
+  - biopython            # SeqIO / NCBIXML
+  - requests             # Entrez HTTP 依赖
+  - click                # CLI 包装
+  - tqdm                 # 若将来想打进度条
+

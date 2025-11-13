@@ -1,0 +1,9 @@
+[mafft_pick] hits_after_filter=20
+[mafft_pick] fetched=20 sequences from NCBI
+[mafft_pick] built index with 50 keys
+[mafft_pick] final_sequences_for_alignment=21
+[mafft_pick] alignment_complete, total_sequences=21
+[mafft_pick] windows_before_cutoff=863, cutoff_threshold=0.9
+[mafft_pick] windows_after_cutoff=863
+[mafft_pick] windows_after_merge=1 (gap=0, score=mean)
+[mafft_pick] wrote 1 conserved windows to BED file

@@ -1,0 +1,7 @@
+seq_id	mode	pair_id	left_ok_start	left_ok_len	right_ok_start	right_ok_len	status	pair_index	product_size	pair_penalty	left_seq	left_start	left_len	left_tm	left_gc	right_seq	right_start	right_len	right_tm	right_gc	any_th	end_th	explain
+IDH2	include	conswin_1					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+IDH2	include	conswin_2					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+IDH2	include	conswin_3					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+IDH2	include	conswin_4					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+IDH2	include	conswin_5					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE
+IDH2	include	conswin_6					ERROR																SEQUENCE_INCLUDED_REGION length < min PRIMER_PRODUCT_SIZE_RANGE

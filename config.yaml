@@ -1,0 +1,150 @@
+samples:
+- sequence
+ncbi:
+  email: ruoyao.bai@mail.mcgill.ca
+  api_key: cfcb08be6ce5472f6697b5270cac61597f08
+  db: nt
+  hitlist: 120
+  task: megablast
+entropy:
+  window: 20
+  identity: 0.9
+  max_hits: 20
+  step: 4
+  metric: entropy
+  cutoff: 0.9
+  col_min_coverage: 0.8
+  win_min_cov_frac: 0.8
+  lcr_filter: true
+  lcr_min_entropy_bits: 1.2
+  lcr_max_homopolymer: 5
+homology_filter:
+  min_qcov: 0.7
+  min_pident: 0.8
+  max_len: 10000
+  max_N_frac: 0.1
+  per_species_one: true
+  max_after_filter: 60
+  downweight_duplicates: true
+  pre_crop: true
+  pad: 100
+p3:
+  bind_range: 0-1275 1356-3519
+  size_range: 90-180
+  num_return: 5
+  opt_size: 20
+  min_size: 18
+  max_size: 27
+  opt_tm: 60.0
+  min_tm: 57.0
+  max_tm: 63.0
+  min_gc: 35.0
+  max_gc: 65.0
+  gc_clamp: 0
+  max_polyx: 4
+  salt_monovalent: 50.0
+  salt_divalent: 1.5
+  dntp_conc: 0.6
+  max_self_any_th: 45.0
+  max_self_end_th: 35.0
+  max_hairpin_th: 24.0
+  use_conserved_windows: true
+specificity:
+  db: nt
+  hitlist: 100
+  size_range: 90-200
+  min_tail: 10
+  fast_mode: false
+  check_all_primers: true
+input_fastas:
+  TERT: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/TERT.fasta
+  POLE: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/POLE.fasta
+  MPL: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/MPL.fasta
+  KRAS: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/KRAS.fasta
+  IDH2: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/IDH2.fasta
+  IDH1: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/IDH1.fasta
+  FOXL2: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/FOXL2.fasta
+  Ckit: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/Ckit.fasta
+  TP53: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/TP53.fasta
+  MYD88: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/MYD88.fasta
+  JAK2: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/JAK2.fasta
+  H3F3B: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/H3F3B.fasta
+  H3F3A: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/H3F3A.fasta
+  GNAS: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/GNAS.fasta
+  FGFR3_E10: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/FGFR3_E10.fasta
+  FGFR3_E7: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/FGFR3_E7.fasta
+  EICER1_EXON25: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/EICER1_EXON25.fasta
+  EICER1_EXON24: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/EICER1_EXON24.fasta
+  CTNNB1: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/CTNNB1.fasta
+  CALR: /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/CALR.fasta
+batch_modes:
+  blast_remote: single
+  mafft_conserved: single
+  primer3_design: single
+  specificity: single
+custom_blast_inputs:
+  CALR: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/CALR.xml
+  Ckit: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/Ckit.xml
+  CTNNB1: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/CTNNB1.xml
+  EICER1_EXON24: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/EICER1_EXON24.xml
+  EICER1_EXON25: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/EICER1_EXON25.xml
+  FGFR3_E10: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/FGFR3_E10.xml
+  FGFR3_E7: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/FGFR3_E7.xml
+  FOXL2: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/FOXL2.xml
+  GNAS: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/GNAS.xml
+  H3F3A: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/H3F3A.xml
+  H3F3B: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/H3F3B.xml
+  IDH1: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/IDH1.xml
+  IDH2: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/IDH2.xml
+  JAK2: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/JAK2.xml
+  KRAS: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/KRAS.xml
+  MPL: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/MPL.xml
+  MYD88: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/MYD88.xml
+  POLE: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/POLE.xml
+  TERT: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/TERT.xml
+  TP53: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/TP53.xml
+custom_bed_inputs:
+  CALR: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/CALR.conserved.bed
+  Ckit: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/Ckit.conserved.bed
+  CTNNB1: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/CTNNB1.conserved.bed
+  EICER1_EXON24: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/EICER1_EXON24.conserved.bed
+  EICER1_EXON25: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/EICER1_EXON25.conserved.bed
+  FGFR3_E10: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/FGFR3_E10.conserved.bed
+  FGFR3_E7: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/FGFR3_E7.conserved.bed
+  FOXL2: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/FOXL2.conserved.bed
+  GNAS: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/GNAS.conserved.bed
+  H3F3A: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/H3F3A.conserved.bed
+  H3F3B: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/H3F3B.conserved.bed
+  IDH1: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/IDH1.conserved.bed
+  IDH2: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/IDH2.conserved.bed
+  JAK2: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/JAK2.conserved.bed
+  KRAS: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/KRAS.conserved.bed
+  MPL: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/MPL.conserved.bed
+  MYD88: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/MYD88.conserved.bed
+  POLE: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/POLE.conserved.bed
+  TERT: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/TERT.conserved.bed
+  TP53: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/TP53.conserved.bed
+custom_primer_inputs:
+  CALR: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/CALR.raw.tsv
+  Ckit: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/Ckit.raw.tsv
+  CTNNB1: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/CTNNB1.raw.tsv
+  EICER1_EXON24: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/EICER1_EXON24.raw.tsv
+  EICER1_EXON25: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/EICER1_EXON25.raw.tsv
+  FGFR3_E10: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/FGFR3_E10.raw.tsv
+  FGFR3_E7: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/FGFR3_E7.raw.tsv
+  FOXL2: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/FOXL2.raw.tsv
+  GNAS: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/GNAS.raw.tsv
+  H3F3A: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/H3F3A.raw.tsv
+  H3F3B: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/H3F3B.raw.tsv
+  IDH1: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/IDH1.raw.tsv
+  IDH2: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/IDH2.raw.tsv
+  JAK2: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/JAK2.raw.tsv
+  KRAS: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/KRAS.raw.tsv
+  MPL: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/MPL.raw.tsv
+  MYD88: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/MYD88.raw.tsv
+  POLE: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/POLE.raw.tsv
+  TERT: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/TERT.raw.tsv
+  TP53: /mnt/c/Users/17518/PycharmProjects/primer_designer/primer/TP53.raw.tsv
+input_fasta: /mnt/c/Users/17518/PycharmProjects/primer_designer/sequence.fasta
+custom_blast_input: /mnt/c/Users/17518/PycharmProjects/primer_designer/blast/sequence.xml
+custom_bed_input: /mnt/c/Users/17518/PycharmProjects/primer_designer/mafft/sequence.conserved.bed

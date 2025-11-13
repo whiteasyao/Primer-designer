@@ -1,0 +1,38 @@
+name: primer_env           # 环境名（conda activate primer_env）
+channels:
+  - conda-forge            # 通用开源包
+  - bioconda               # 生信/生命科学
+dependencies:
+  # ── Python 栈 ──────────
+  - python=3.11
+  - biopython
+  - pandas
+  # ── CLI / C 扩展 ──────
+  - blast   # ncbi‑blast+
+  - mafft
+  - primer3-py
+  # ── 开发工具（可选） ──
+  - pytest
+  - black
+  # ── pdependencies:
+  # ─ Core ─
+  - python =3.11
+  - biopython
+  - primer3-py
+  - blast
+  - mafft
+  - snakemake
+  - scikit-bio
+  - pandas
+  - numpy
+  # ─ GUI (二选一) ─
+  - pip:
+      - PyQt6    # 桌面版
+  # - streamlit       # 若做 Web 版
+  # ─ Tooling ─
+  - loguru            # 日志
+  - pydantic
+  # ─ Test / Dev ─
+  - pytest
+  - black
+  - pre-commit

@@ -1,0 +1,18 @@
+name: primer_primer3             # 仅作前缀标识，可随意
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # ── 运行环境 ─────────────────────────────────────────────
+  - python =3.11                 # 与其它 env 版本保持一致
+  # ── 核心库 ───────────────────────────────────────────────
+  - primer3-py                   # Python bindings for Primer3 (≃ libprimer3 + Cython wrapper)
+  - biopython                    # 读写 FASTA / SeqIO
+  # ── CLI & 辅助 ───────────────────────────────────────────
+  - click                        # scripts/primer3_design.py 的参数解析
+  - pandas                       # 若后续脚本想用 DataFrame 处理结果
+  - openpyxl                     # Excel 文件读写支持
+  # ── 运行时依赖 (网络 / 日志) ───────────────────────────────
+  - requests                     # 偶尔需 HTTP（可选，体积小）
+  - tqdm                         # 日后加进度条时不需再改 env
+

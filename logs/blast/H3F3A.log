@@ -1,0 +1,5 @@
+[remote_blast] Processing /mnt/c/Users/17518/PycharmProjects/primer_designer/backend/tasks/fastas/H3F3A.fasta -> blast/H3F3A.xml
+[remote_blast] Sequence length: 600 bp
+[remote_blast] cache miss - running BLAST...
+[remote_blast] BLAST completed, result cached
+[remote_blast] XML written to blast/H3F3A.xml

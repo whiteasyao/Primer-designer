@@ -1,0 +1,3402 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastn</BlastOutput_program>
+  <BlastOutput_version>BLASTN 2.17.0+</BlastOutput_version>
+  <BlastOutput_reference>Zheng Zhang, Scott Schwartz, Lukas Wagner, and Webb Miller (2000), &quot;A greedy algorithm for aligning DNA sequences&quot;, J Comput Biol 2000; 7(1-2):203-14.</BlastOutput_reference>
+  <BlastOutput_db>core_nt</BlastOutput_db>
+  <BlastOutput_query-ID>Query_3872461</BlastOutput_query-ID>
+  <BlastOutput_query-def>No definition line</BlastOutput_query-def>
+  <BlastOutput_query-len>600</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_expect>1e-05</Parameters_expect>
+      <Parameters_sc-match>1</Parameters_sc-match>
+      <Parameters_sc-mismatch>-2</Parameters_sc-mismatch>
+      <Parameters_gap-open>0</Parameters_gap-open>
+      <Parameters_gap-extend>0</Parameters_gap-extend>
+      <Parameters_filter>L;m;</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_3872461</Iteration_query-ID>
+  <Iteration_query-def>No definition line</Iteration_query-def>
+  <Iteration_query-len>600</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gi|562155826|ref|NG_033840.1|</Hit_id>
+  <Hit_def>Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), RefSeqGene (LRG_789) on chromosome 12</Hit_def>
+  <Hit_accession>NG_033840</Hit_accession>
+  <Hit_len>70763</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>1109.11</Hsp_bit-score>
+      <Hsp_score>600</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>15630</Hsp_hit-from>
+      <Hsp_hit-to>16229</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>600</Hsp_identity>
+      <Hsp_positive>600</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>600</Hsp_align-len>
+      <Hsp_qseq>AAGTTCTGTGATTTTAGGCTTGTCCTGTGATCAGCTGCTCTCTTAGGTATGTCAGTTTTCATACCATAGGGAGTCGTGATACTCTTGATGTAGGTTGGTTAGTCTTAGGGTCCTTCTCCCAGCTCTAGAGCCTTTTGACTCTTTTAACAACCAGAGGGAGGTAGAGCAGGCTGGGGGTGGGTGTTCAGGGAGGCCTAATGGGGAGTTTAGAGCTTGGCTTTATGCTTATTTTGTCCCCACAGGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGTGAGCAGGTGGCTTCTGGGAAGTAAGCTCCTGGGATGGGGACCTTGTCTGGTCCCCATACTACAGCAGCATCTGCCCCACTGTTAGTATTTGTTGAGTGAATAATGAGTTAGTCCAGGAATGGGAGCAACCAAGCCGTTCCGACCTCCAGCTGTACCCTCCCCTTTCGAGTGGGAATCCACACACAGAGCGTCTCTTCTCAGGAAGCTTAAAGCACTTTCACATTGCTGTGGACTTCTTTGTAGTGAGA</Hsp_qseq>
+      <Hsp_hseq>AAGTTCTGTGATTTTAGGCTTGTCCTGTGATCAGCTGCTCTCTTAGGTATGTCAGTTTTCATACCATAGGGAGTCGTGATACTCTTGATGTAGGTTGGTTAGTCTTAGGGTCCTTCTCCCAGCTCTAGAGCCTTTTGACTCTTTTAACAACCAGAGGGAGGTAGAGCAGGCTGGGGGTGGGTGTTCAGGGAGGCCTAATGGGGAGTTTAGAGCTTGGCTTTATGCTTATTTTGTCCCCACAGGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGTGAGCAGGTGGCTTCTGGGAAGTAAGCTCCTGGGATGGGGACCTTGTCTGGTCCCCATACTACAGCAGCATCTGCCCCACTGTTAGTATTTGTTGAGTGAATAATGAGTTAGTCCAGGAATGGGAGCAACCAAGCCGTTCCGACCTCCAGCTGTACCCTCCCCTTTCGAGTGGGAATCCACACACAGAGCGTCTCTTCTCAGGAAGCTTAAAGCACTTTCACATTGCTGTGGACTTCTTTGTAGTGAGA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gi|28570290|gb|AC135586.8|</Hit_id>
+  <Hit_def>Homo sapiens 12 BAC RP13-672B3 (Roswell Park Cancer Institute Human BAC Library) complete sequence</Hit_def>
+  <Hit_accession>AC135586</Hit_accession>
+  <Hit_len>74913</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>1109.11</Hsp_bit-score>
+      <Hsp_score>600</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>72057</Hsp_hit-from>
+      <Hsp_hit-to>72656</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>600</Hsp_identity>
+      <Hsp_positive>600</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>600</Hsp_align-len>
+      <Hsp_qseq>AAGTTCTGTGATTTTAGGCTTGTCCTGTGATCAGCTGCTCTCTTAGGTATGTCAGTTTTCATACCATAGGGAGTCGTGATACTCTTGATGTAGGTTGGTTAGTCTTAGGGTCCTTCTCCCAGCTCTAGAGCCTTTTGACTCTTTTAACAACCAGAGGGAGGTAGAGCAGGCTGGGGGTGGGTGTTCAGGGAGGCCTAATGGGGAGTTTAGAGCTTGGCTTTATGCTTATTTTGTCCCCACAGGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGTGAGCAGGTGGCTTCTGGGAAGTAAGCTCCTGGGATGGGGACCTTGTCTGGTCCCCATACTACAGCAGCATCTGCCCCACTGTTAGTATTTGTTGAGTGAATAATGAGTTAGTCCAGGAATGGGAGCAACCAAGCCGTTCCGACCTCCAGCTGTACCCTCCCCTTTCGAGTGGGAATCCACACACAGAGCGTCTCTTCTCAGGAAGCTTAAAGCACTTTCACATTGCTGTGGACTTCTTTGTAGTGAGA</Hsp_qseq>
+      <Hsp_hseq>AAGTTCTGTGATTTTAGGCTTGTCCTGTGATCAGCTGCTCTCTTAGGTATGTCAGTTTTCATACCATAGGGAGTCGTGATACTCTTGATGTAGGTTGGTTAGTCTTAGGGTCCTTCTCCCAGCTCTAGAGCCTTTTGACTCTTTTAACAACCAGAGGGAGGTAGAGCAGGCTGGGGGTGGGTGTTCAGGGAGGCCTAATGGGGAGTTTAGAGCTTGGCTTTATGCTTATTTTGTCCCCACAGGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGTGAGCAGGTGGCTTCTGGGAAGTAAGCTCCTGGGATGGGGACCTTGTCTGGTCCCCATACTACAGCAGCATCTGCCCCACTGTTAGTATTTGTTGAGTGAATAATGAGTTAGTCCAGGAATGGGAGCAACCAAGCCGTTCCGACCTCCAGCTGTACCCTCCCCTTTCGAGTGGGAATCCACACACAGAGCGTCTCTTCTCAGGAAGCTTAAAGCACTTTCACATTGCTGTGGACTTCTTTGTAGTGAGA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gi|30039660|gb|AY273166.1|</Hit_id>
+  <Hit_def>Homo sapiens polymerase (DNA directed), epsilon (POLE1) gene, partial cds</Hit_def>
+  <Hit_accession>AY273166</Hit_accession>
+  <Hit_len>58992</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>1109.11</Hsp_bit-score>
+      <Hsp_score>600</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>5207</Hsp_hit-from>
+      <Hsp_hit-to>5806</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>600</Hsp_identity>
+      <Hsp_positive>600</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>600</Hsp_align-len>
+      <Hsp_qseq>AAGTTCTGTGATTTTAGGCTTGTCCTGTGATCAGCTGCTCTCTTAGGTATGTCAGTTTTCATACCATAGGGAGTCGTGATACTCTTGATGTAGGTTGGTTAGTCTTAGGGTCCTTCTCCCAGCTCTAGAGCCTTTTGACTCTTTTAACAACCAGAGGGAGGTAGAGCAGGCTGGGGGTGGGTGTTCAGGGAGGCCTAATGGGGAGTTTAGAGCTTGGCTTTATGCTTATTTTGTCCCCACAGGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGTGAGCAGGTGGCTTCTGGGAAGTAAGCTCCTGGGATGGGGACCTTGTCTGGTCCCCATACTACAGCAGCATCTGCCCCACTGTTAGTATTTGTTGAGTGAATAATGAGTTAGTCCAGGAATGGGAGCAACCAAGCCGTTCCGACCTCCAGCTGTACCCTCCCCTTTCGAGTGGGAATCCACACACAGAGCGTCTCTTCTCAGGAAGCTTAAAGCACTTTCACATTGCTGTGGACTTCTTTGTAGTGAGA</Hsp_qseq>
+      <Hsp_hseq>AAGTTCTGTGATTTTAGGCTTGTCCTGTGATCAGCTGCTCTCTTAGGTATGTCAGTTTTCATACCATAGGGAGTCGTGATACTCTTGATGTAGGTTGGTTAGTCTTAGGGTCCTTCTCCCAGCTCTAGAGCCTTTTGACTCTTTTAACAACCAGAGGGAGGTAGAGCAGGCTGGGGGTGGGTGTTCAGGGAGGCCTAATGGGGAGTTTAGAGCTTGGCTTTATGCTTATTTTGTCCCCACAGGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGTGAGCAGGTGGCTTCTGGGAAGTAAGCTCCTGGGATGGGGACCTTGTCTGGTCCCCATACTACAGCAGCATCTGCCCCACTGTTAGTATTTGTTGAGTGAATAATGAGTTAGTCCAGGAATGGGAGCAACCAAGCCGTTCCGACCTCCAGCTGTACCCTCCCCTTTCGAGTGGGAATCCACACACAGAGCGTCTCTTCTCAGGAAGCTTAAAGCACTTTCACATTGCTGTGGACTTCTTTGTAGTGAGA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gi|1015637166|gb|AH008000.2|</Hit_id>
+  <Hit_def>Homo sapiens DNA polymerase epsilon catalytic subunit protein (POLE1) gene, complete cds, alternatively spliced</Hit_def>
+  <Hit_accession>AH008000</Hit_accession>
+  <Hit_len>26003</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>669.607</Hsp_bit-score>
+      <Hsp_score>362</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>116</Hsp_query-from>
+      <Hsp_query-to>490</Hsp_query-to>
+      <Hsp_hit-from>10408</Hsp_hit-from>
+      <Hsp_hit-to>10780</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>372</Hsp_identity>
+      <Hsp_positive>372</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>376</Hsp_align-len>
+      <Hsp_qseq>CTCCCAGCTCTAGAGCCTTTTGACTCTTTTAACAACCAGAGGGAGGTAGAGCAGGCTGGGGGTGGGTGTTCAGGGAGGCCTAATGGGGAGTTTAGAGCTTGGCTTTATGCTTATTTTGTCCCCACAGGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGTGAGCAGGTGGCTTCTGGGAAGTAAGCTCCTGGGATGGGGACCTTGTCTGGTCCCCATACTACAGCAGCATCTGCCCCACTGTTAGTA-TTTGTTGAGTGAATAATGAGTTAGTCCAGGAATGGGAGCAACCAAGCCGTT</Hsp_qseq>
+      <Hsp_hseq>CTCCCAGCTCTAGAGCCTTT-GACTC-TTTAACAACCAGAGGGAGGTAGAGCAGGCTGGGGGTGGGTGTTCAGGGAGGCCTAATGGGGAGTTTAGAGCTTGGCTTTATGCTTATTTTGT-CCCACAGGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGTGAGCAGGTGGCTTCTGGGAAGTAAGCTCCTGGGATGGGGACCTTGTCTGGTCCCCATACTACAGCAGCATCTGCCCCACTGTTAGTATTTTGTTGAGTGAATAATGAGTTAGTCCAGGAATGGGAGCAACCAAGCCGTT</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||| ||||| |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gi|2697686708|ref|XR_010147873.1|</Hit_id>
+  <Hit_def>PREDICTED: Pan troglodytes DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X7, misc_RNA</Hit_def>
+  <Hit_accession>XR_010147873</Hit_accession>
+  <Hit_len>6479</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1003</Hsp_hit-from>
+      <Hsp_hit-to>1111</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gi|3192937|gb|L09561.1|HUMDNPOLCS</Hit_id>
+  <Hit_def>Homo sapiens DNA polymerase epsilon, catalytic polypeptide mRNA, complete cds</Hit_def>
+  <Hit_accession>L09561</Hit_accession>
+  <Hit_len>6912</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>846</Hsp_hit-from>
+      <Hsp_hit-to>954</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>gi|219521574|gb|BC144561.1|</Hit_id>
+  <Hit_def>Homo sapiens cDNA clone IMAGE:9053089</Hit_def>
+  <Hit_accession>BC144561</Hit_accession>
+  <Hit_len>8011</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>355</Hsp_query-to>
+      <Hsp_hit-from>834</Hsp_hit-from>
+      <Hsp_hit-to>945</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGTGAG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG-GAG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>gi|2697686703|ref|XR_010147870.1|</Hit_id>
+  <Hit_def>PREDICTED: Pan troglodytes DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, misc_RNA</Hit_def>
+  <Hit_accession>XR_010147870</Hit_accession>
+  <Hit_len>8219</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>800</Hsp_hit-from>
+      <Hsp_hit-to>908</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>gi|2217289595|ref|XM_011534799.3|</Hit_id>
+  <Hit_def>PREDICTED: Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, mRNA &gt;gi|2462532501|ref|XM_054372312.1| PREDICTED: Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, mRNA</Hit_def>
+  <Hit_accession>XM_011534799</Hit_accession>
+  <Hit_len>5765</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>829</Hsp_hit-from>
+      <Hsp_hit-to>937</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>gi|2697686707|ref|XR_010147872.1|</Hit_id>
+  <Hit_def>PREDICTED: Pan troglodytes DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X6, misc_RNA</Hit_def>
+  <Hit_accession>XR_010147872</Hit_accession>
+  <Hit_len>8241</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>822</Hsp_hit-from>
+      <Hsp_hit-to>930</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>gi|2697686700|ref|XR_010147869.1|</Hit_id>
+  <Hit_def>PREDICTED: Pan troglodytes DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, misc_RNA</Hit_def>
+  <Hit_accession>XR_010147869</Hit_accession>
+  <Hit_len>8422</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1003</Hsp_hit-from>
+      <Hsp_hit-to>1111</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>gi|2694573050|ref|XM_024256531.3|</Hit_id>
+  <Hit_def>PREDICTED: Pongo abelii DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_024256531</Hit_accession>
+  <Hit_len>8875</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>919</Hsp_hit-from>
+      <Hsp_hit-to>1027</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>gi|2464088426|ref|XM_054528474.1|</Hit_id>
+  <Hit_def>PREDICTED: Pongo abelii DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, mRNA</Hit_def>
+  <Hit_accession>XM_054528474</Hit_accession>
+  <Hit_len>8785</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>829</Hsp_hit-from>
+      <Hsp_hit-to>937</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>gi|62089389|dbj|AB209902.1|</Hit_id>
+  <Hit_def>Homo sapiens mRNA for DNA polymerase epsilon catalytic subunit variant protein</Hit_def>
+  <Hit_accession>AB209902</Hit_accession>
+  <Hit_len>5067</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>226</Hsp_hit-from>
+      <Hsp_hit-to>334</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>gi|2217289596|ref|XM_047429018.1|</Hit_id>
+  <Hit_def>PREDICTED: Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X4, mRNA &gt;gi|2462532503|ref|XM_054372313.1| PREDICTED: Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X4, mRNA</Hit_def>
+  <Hit_accession>XM_047429018</Hit_accession>
+  <Hit_len>5741</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>829</Hsp_hit-from>
+      <Hsp_hit-to>937</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>gi|2694573054|ref|XM_054528475.2|</Hit_id>
+  <Hit_def>PREDICTED: Pongo abelii DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X5, mRNA</Hit_def>
+  <Hit_accession>XM_054528475</Hit_accession>
+  <Hit_len>8289</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>333</Hsp_hit-from>
+      <Hsp_hit-to>441</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>gi|1732746256|ref|NM_006231.4|</Hit_id>
+  <Hit_def>Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>NM_006231</Hit_accession>
+  <Hit_len>7823</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>829</Hsp_hit-from>
+      <Hsp_hit-to>937</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>gi|1206034|gb|U49356.1|HSU49356</Hit_id>
+  <Hit_def>Human DNA polymerase epsilon catalytic subunit mRNA, complete cds</Hit_def>
+  <Hit_accession>U49356</Hit_accession>
+  <Hit_len>6858</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>802</Hsp_hit-from>
+      <Hsp_hit-to>910</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>gi|2217289598|ref|XR_941395.3|</Hit_id>
+  <Hit_def>PREDICTED: Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X5, misc_RNA &gt;gi|2462532505|ref|XR_008488621.1| PREDICTED: Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X5, misc_RNA</Hit_def>
+  <Hit_accession>XR_941395</Hit_accession>
+  <Hit_len>4477</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>829</Hsp_hit-from>
+      <Hsp_hit-to>937</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>gi|2697686704|ref|XM_016924682.4|</Hit_id>
+  <Hit_def>PREDICTED: Pan troglodytes DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X4, mRNA</Hit_def>
+  <Hit_accession>XM_016924682</Hit_accession>
+  <Hit_len>7794</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>800</Hsp_hit-from>
+      <Hsp_hit-to>908</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>gi|2217289593|ref|XM_011534795.4|</Hit_id>
+  <Hit_def>PREDICTED: Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA &gt;gi|2462532497|ref|XM_054372310.1| PREDICTED: Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_011534795</Hit_accession>
+  <Hit_len>7087</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>829</Hsp_hit-from>
+      <Hsp_hit-to>937</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>gi|2697686706|ref|XR_010147871.1|</Hit_id>
+  <Hit_def>PREDICTED: Pan troglodytes DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X5, misc_RNA</Hit_def>
+  <Hit_accession>XR_010147871</Hit_accession>
+  <Hit_len>8110</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1003</Hsp_hit-from>
+      <Hsp_hit-to>1111</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>gi|2697686701|ref|XM_016924680.4|</Hit_id>
+  <Hit_def>PREDICTED: Pan troglodytes DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_016924680</Hit_accession>
+  <Hit_len>7997</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1003</Hsp_hit-from>
+      <Hsp_hit-to>1111</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>gi|2694573053|ref|XR_008512430.2|</Hit_id>
+  <Hit_def>PREDICTED: Pongo abelii DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X4, misc_RNA</Hit_def>
+  <Hit_accession>XR_008512430</Hit_accession>
+  <Hit_len>6886</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>921</Hsp_hit-from>
+      <Hsp_hit-to>1029</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>gi|2694573051|ref|XM_063712368.1|</Hit_id>
+  <Hit_def>PREDICTED: Pongo abelii DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_063712368</Hit_accession>
+  <Hit_len>8721</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>765</Hsp_hit-from>
+      <Hsp_hit-to>873</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>gi|2695774002|ref|XM_063646852.1|</Hit_id>
+  <Hit_def>PREDICTED: Pongo pygmaeus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_063646852</Hit_accession>
+  <Hit_len>7760</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>906</Hsp_hit-from>
+      <Hsp_hit-to>1014</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>gi|303156|gb|S60080.1|</Hit_id>
+  <Hit_def>DNA polymerase epsilon catalytic subunit [human, HeLa cells, mRNA, 6794 nt]</Hit_def>
+  <Hit_accession>S60080</Hit_accession>
+  <Hit_len>6794</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>734</Hsp_hit-from>
+      <Hsp_hit-to>842</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>gi|2695774001|ref|XM_054444862.2|</Hit_id>
+  <Hit_def>PREDICTED: Pongo pygmaeus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_054444862</Hit_accession>
+  <Hit_len>7904</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>906</Hsp_hit-from>
+      <Hsp_hit-to>1014</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>gi|2697686709|ref|XR_010147874.1|</Hit_id>
+  <Hit_def>PREDICTED: Pan troglodytes DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X8, misc_RNA</Hit_def>
+  <Hit_accession>XR_010147874</Hit_accession>
+  <Hit_len>8322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>832</Hsp_hit-from>
+      <Hsp_hit-to>940</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>gi|225000183|gb|BC172436.1|</Hit_id>
+  <Hit_def>Synthetic construct Homo sapiens clone IMAGE:100069130, MGC:199141 polymerase (DNA directed), epsilon (POLE) mRNA, encodes complete protein</Hit_def>
+  <Hit_accession>BC172436</Hit_accession>
+  <Hit_len>6922</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.405</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>6.05099e-47</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>836</Hsp_hit-from>
+      <Hsp_hit-to>944</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>gi|2954731746|ref|XM_037994817.2|</Hit_id>
+  <Hit_def>PREDICTED: Chlorocebus sabaeus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_037994817</Hit_accession>
+  <Hit_len>8150</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>864</Hsp_hit-from>
+      <Hsp_hit-to>972</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>gi|795113738|ref|XM_011961335.1|</Hit_id>
+  <Hit_def>PREDICTED: Colobus angolensis palliatus polymerase (DNA directed), epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_011961335</Hit_accession>
+  <Hit_len>7660</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>737</Hsp_hit-from>
+      <Hsp_hit-to>845</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>33</Hit_num>
+  <Hit_id>gi|2954731750|ref|XM_073021274.1|</Hit_id>
+  <Hit_def>PREDICTED: Chlorocebus sabaeus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, mRNA</Hit_def>
+  <Hit_accession>XM_073021274</Hit_accession>
+  <Hit_len>8105</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>819</Hsp_hit-from>
+      <Hsp_hit-to>927</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>34</Hit_num>
+  <Hit_id>gi|1751195949|ref|XM_030939808.1|</Hit_id>
+  <Hit_def>PREDICTED: Rhinopithecus roxellana DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_030939808</Hit_accession>
+  <Hit_len>7980</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>994</Hsp_hit-from>
+      <Hsp_hit-to>1102</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>35</Hit_num>
+  <Hit_id>gi|1751195951|ref|XM_030939809.1|</Hit_id>
+  <Hit_def>PREDICTED: Rhinopithecus roxellana DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_030939809</Hit_accession>
+  <Hit_len>7461</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>994</Hsp_hit-from>
+      <Hsp_hit-to>1102</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>36</Hit_num>
+  <Hit_id>gi|1751195953|ref|XR_004059748.1|</Hit_id>
+  <Hit_def>PREDICTED: Rhinopithecus roxellana DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, misc_RNA</Hit_def>
+  <Hit_accession>XR_004059748</Hit_accession>
+  <Hit_len>6735</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>994</Hsp_hit-from>
+      <Hsp_hit-to>1102</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>37</Hit_num>
+  <Hit_id>gi|2694312848|ref|XM_034934911.3|</Hit_id>
+  <Hit_def>PREDICTED: Pan paniscus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, mRNA</Hit_def>
+  <Hit_accession>XM_034934911</Hit_accession>
+  <Hit_len>6320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>920</Hsp_hit-from>
+      <Hsp_hit-to>1028</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>38</Hit_num>
+  <Hit_id>gi|2694907395|ref|XR_004066829.3|</Hit_id>
+  <Hit_def>PREDICTED: Gorilla gorilla gorilla DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, misc_RNA</Hit_def>
+  <Hit_accession>XR_004066829</Hit_accession>
+  <Hit_len>7475</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>940</Hsp_hit-from>
+      <Hsp_hit-to>1048</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCACTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>39</Hit_num>
+  <Hit_id>gi|2715623101|ref|XM_064379527.1|</Hit_id>
+  <Hit_def>PREDICTED: Aotus nancymaae DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_064379527</Hit_accession>
+  <Hit_len>7677</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>802</Hsp_hit-from>
+      <Hsp_hit-to>910</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACGGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>40</Hit_num>
+  <Hit_id>gi|1059192759|ref|XM_017895682.1|</Hit_id>
+  <Hit_def>PREDICTED: Rhinopithecus bieti DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_017895682</Hit_accession>
+  <Hit_len>7748</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>737</Hsp_hit-from>
+      <Hsp_hit-to>845</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>41</Hit_num>
+  <Hit_id>gi|2694312846|ref|XM_003814590.6|</Hit_id>
+  <Hit_def>PREDICTED: Pan paniscus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_003814590</Hit_accession>
+  <Hit_len>7914</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>920</Hsp_hit-from>
+      <Hsp_hit-to>1028</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>42</Hit_num>
+  <Hit_id>gi|1788672581|ref|XM_023196783.3|</Hit_id>
+  <Hit_def>PREDICTED: Piliocolobus tephrosceles DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_023196783</Hit_accession>
+  <Hit_len>7990</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1005</Hsp_hit-from>
+      <Hsp_hit-to>1113</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>43</Hit_num>
+  <Hit_id>gi|1934010682|ref|XM_017513624.2|</Hit_id>
+  <Hit_def>PREDICTED: Cebus imitator DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_017513624</Hit_accession>
+  <Hit_len>7975</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1003</Hsp_hit-from>
+      <Hsp_hit-to>1111</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACGGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>44</Hit_num>
+  <Hit_id>gi|2954731748|ref|XM_037994821.2|</Hit_id>
+  <Hit_def>PREDICTED: Chlorocebus sabaeus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_037994821</Hit_accession>
+  <Hit_len>8117</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>864</Hsp_hit-from>
+      <Hsp_hit-to>972</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>45</Hit_num>
+  <Hit_id>gi|2715623105|ref|XM_064379529.1|</Hit_id>
+  <Hit_def>PREDICTED: Aotus nancymaae DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, mRNA</Hit_def>
+  <Hit_accession>XM_064379529</Hit_accession>
+  <Hit_len>6399</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>802</Hsp_hit-from>
+      <Hsp_hit-to>910</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACGGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>46</Hit_num>
+  <Hit_id>gi|2954731752|ref|XR_005239149.2|</Hit_id>
+  <Hit_def>PREDICTED: Chlorocebus sabaeus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X4, misc_RNA</Hit_def>
+  <Hit_accession>XR_005239149</Hit_accession>
+  <Hit_len>6430</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>864</Hsp_hit-from>
+      <Hsp_hit-to>972</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>47</Hit_num>
+  <Hit_id>gi|2694907393|ref|XM_031000656.3|</Hit_id>
+  <Hit_def>PREDICTED: Gorilla gorilla gorilla DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_031000656</Hit_accession>
+  <Hit_len>7931</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>940</Hsp_hit-from>
+      <Hsp_hit-to>1048</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCACTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>48</Hit_num>
+  <Hit_id>gi|2715623103|ref|XM_064379528.1|</Hit_id>
+  <Hit_def>PREDICTED: Aotus nancymaae DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_064379528</Hit_accession>
+  <Hit_len>7848</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>973</Hsp_hit-from>
+      <Hsp_hit-to>1081</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACGGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>49</Hit_num>
+  <Hit_id>gi|2993495897|ref|XM_039471600.2|</Hit_id>
+  <Hit_def>PREDICTED: Saimiri boliviensis DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_039471600</Hit_accession>
+  <Hit_len>7749</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>820</Hsp_hit-from>
+      <Hsp_hit-to>928</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACGGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>50</Hit_num>
+  <Hit_id>gi|2694312847|ref|XM_055096418.2|</Hit_id>
+  <Hit_def>PREDICTED: Pan paniscus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_055096418</Hit_accession>
+  <Hit_len>6414</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>920</Hsp_hit-from>
+      <Hsp_hit-to>1028</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>51</Hit_num>
+  <Hit_id>gi|2694907394|ref|XR_004066830.3|</Hit_id>
+  <Hit_def>PREDICTED: Gorilla gorilla gorilla DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, misc_RNA</Hit_def>
+  <Hit_accession>XR_004066830</Hit_accession>
+  <Hit_len>7312</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>2.81525e-45</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>940</Hsp_hit-from>
+      <Hsp_hit-to>1048</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCACTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>52</Hit_num>
+  <Hit_id>gi|2169295338|ref|XM_036434328.2|</Hit_id>
+  <Hit_def>PREDICTED: Pipistrellus kuhlii DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_036434328</Hit_accession>
+  <Hit_len>7753</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>193.172</Hsp_bit-score>
+      <Hsp_score>104</Hsp_score>
+      <Hsp_evalue>3.64176e-44</Hsp_evalue>
+      <Hsp_query-from>242</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>948</Hsp_hit-from>
+      <Hsp_hit-to>1057</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>GGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACGGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>53</Hit_num>
+  <Hit_id>gi|2169295339|ref|XM_036434329.2|</Hit_id>
+  <Hit_def>PREDICTED: Pipistrellus kuhlii DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_036434329</Hit_accession>
+  <Hit_len>7750</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>193.172</Hsp_bit-score>
+      <Hsp_score>104</Hsp_score>
+      <Hsp_evalue>3.64176e-44</Hsp_evalue>
+      <Hsp_query-from>242</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>948</Hsp_hit-from>
+      <Hsp_hit-to>1057</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>GGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACGGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>54</Hit_num>
+  <Hit_id>gi|2169295340|ref|XM_045580327.1|</Hit_id>
+  <Hit_def>PREDICTED: Pipistrellus kuhlii DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, mRNA</Hit_def>
+  <Hit_accession>XM_045580327</Hit_accession>
+  <Hit_len>7660</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>193.172</Hsp_bit-score>
+      <Hsp_score>104</Hsp_score>
+      <Hsp_evalue>3.64176e-44</Hsp_evalue>
+      <Hsp_query-from>242</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>855</Hsp_hit-from>
+      <Hsp_hit-to>964</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>GGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GGACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACGGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>55</Hit_num>
+  <Hit_id>gi|2898498784|ref|XM_071070724.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca nemestrina DNA polymerase epsilon, catalytic subunit (LOC105490588), transcript variant X4, mRNA</Hit_def>
+  <Hit_accession>XM_071070724</Hit_accession>
+  <Hit_len>6348</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>852</Hsp_hit-from>
+      <Hsp_hit-to>960</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>56</Hit_num>
+  <Hit_id>gi|1622847790|ref|XM_015109737.2|</Hit_id>
+  <Hit_def>PREDICTED: Macaca mulatta DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_015109737</Hit_accession>
+  <Hit_len>7943</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1005</Hsp_hit-from>
+      <Hsp_hit-to>1113</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>57</Hit_num>
+  <Hit_id>gi|2694364398|ref|XM_055238083.2|</Hit_id>
+  <Hit_def>PREDICTED: Symphalangus syndactylus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_055238083</Hit_accession>
+  <Hit_len>7824</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>845</Hsp_hit-from>
+      <Hsp_hit-to>953</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTTAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>58</Hit_num>
+  <Hit_id>gi|795146540|ref|XM_011982216.1|</Hit_id>
+  <Hit_def>PREDICTED: Mandrillus leucophaeus polymerase (DNA directed), epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_011982216</Hit_accession>
+  <Hit_len>7735</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>737</Hsp_hit-from>
+      <Hsp_hit-to>845</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>59</Hit_num>
+  <Hit_id>gi|2898498788|ref|XM_071070725.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca nemestrina DNA polymerase epsilon, catalytic subunit (LOC105490588), transcript variant X5, mRNA</Hit_def>
+  <Hit_accession>XM_071070725</Hit_accession>
+  <Hit_len>6235</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>852</Hsp_hit-from>
+      <Hsp_hit-to>960</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>60</Hit_num>
+  <Hit_id>gi|795146535|ref|XM_011982215.1|</Hit_id>
+  <Hit_def>PREDICTED: Mandrillus leucophaeus polymerase (DNA directed), epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_011982215</Hit_accession>
+  <Hit_len>7735</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>737</Hsp_hit-from>
+      <Hsp_hit-to>845</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>61</Hit_num>
+  <Hit_id>gi|2217289594|ref|XM_011534797.4|</Hit_id>
+  <Hit_def>PREDICTED: Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA &gt;gi|2462532499|ref|XM_054372311.1| PREDICTED: Homo sapiens DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_011534797</Hit_accession>
+  <Hit_len>6233</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>249</Hsp_query-from>
+      <Hsp_query-to>355</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>106</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>107</Hsp_align-len>
+      <Hsp_qseq>GTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGTGAG</Hsp_qseq>
+      <Hsp_hseq>GTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG-GAG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>62</Hit_num>
+  <Hit_id>gi|1622847794|ref|XR_003720919.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca mulatta DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X4, misc_RNA</Hit_def>
+  <Hit_accession>XR_003720919</Hit_accession>
+  <Hit_len>7048</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1005</Hsp_hit-from>
+      <Hsp_hit-to>1113</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>63</Hit_num>
+  <Hit_id>gi|795423549|ref|XM_012092135.1|</Hit_id>
+  <Hit_def>PREDICTED: Cercocebus atys polymerase (DNA directed), epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_012092135</Hit_accession>
+  <Hit_len>7997</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1004</Hsp_hit-from>
+      <Hsp_hit-to>1112</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>64</Hit_num>
+  <Hit_id>gi|1777352030|ref|XM_031650942.1|</Hit_id>
+  <Hit_def>PREDICTED: Papio anubis DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_031650942</Hit_accession>
+  <Hit_len>8014</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1005</Hsp_hit-from>
+      <Hsp_hit-to>1113</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>65</Hit_num>
+  <Hit_id>gi|795423558|ref|XR_001020316.1|</Hit_id>
+  <Hit_def>PREDICTED: Cercocebus atys polymerase (DNA directed), epsilon, catalytic subunit (POLE), transcript variant X3, misc_RNA</Hit_def>
+  <Hit_accession>XR_001020316</Hit_accession>
+  <Hit_len>6744</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1003</Hsp_hit-from>
+      <Hsp_hit-to>1111</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>66</Hit_num>
+  <Hit_id>gi|2978587865|ref|XR_012420886.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca fascicularis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, misc_RNA</Hit_def>
+  <Hit_accession>XR_012420886</Hit_accession>
+  <Hit_len>7213</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>845</Hsp_hit-from>
+      <Hsp_hit-to>953</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>67</Hit_num>
+  <Hit_id>gi|1622847795|ref|XR_001438482.2|</Hit_id>
+  <Hit_def>PREDICTED: Macaca mulatta DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X5, misc_RNA</Hit_def>
+  <Hit_accession>XR_001438482</Hit_accession>
+  <Hit_len>6564</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1005</Hsp_hit-from>
+      <Hsp_hit-to>1113</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>68</Hit_num>
+  <Hit_id>gi|2552990336|ref|XM_032168217.2|</Hit_id>
+  <Hit_def>PREDICTED: Hylobates moloch DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_032168217</Hit_accession>
+  <Hit_len>7820</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>842</Hsp_hit-from>
+      <Hsp_hit-to>950</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTTAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>69</Hit_num>
+  <Hit_id>gi|1411090752|ref|XM_025400925.1|</Hit_id>
+  <Hit_def>PREDICTED: Theropithecus gelada DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_025400925</Hit_accession>
+  <Hit_len>7724</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1010</Hsp_hit-from>
+      <Hsp_hit-to>1118</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>70</Hit_num>
+  <Hit_id>gi|2978587866|ref|XR_012420887.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca fascicularis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X4, misc_RNA</Hit_def>
+  <Hit_accession>XR_012420887</Hit_accession>
+  <Hit_len>7291</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>845</Hsp_hit-from>
+      <Hsp_hit-to>953</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>71</Hit_num>
+  <Hit_id>gi|2978587863|ref|XM_045366243.3|</Hit_id>
+  <Hit_def>PREDICTED: Macaca fascicularis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_045366243</Hit_accession>
+  <Hit_len>7617</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>845</Hsp_hit-from>
+      <Hsp_hit-to>953</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>72</Hit_num>
+  <Hit_id>gi|1804471209|ref|XM_032271378.1|</Hit_id>
+  <Hit_def>PREDICTED: Sapajus apella DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_032271378</Hit_accession>
+  <Hit_len>7959</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1004</Hsp_hit-from>
+      <Hsp_hit-to>1112</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACGGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>73</Hit_num>
+  <Hit_id>gi|2898498781|ref|XR_011608620.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca nemestrina DNA polymerase epsilon, catalytic subunit (LOC105490588), transcript variant X3, misc_RNA</Hit_def>
+  <Hit_accession>XR_011608620</Hit_accession>
+  <Hit_len>6450</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>852</Hsp_hit-from>
+      <Hsp_hit-to>960</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>74</Hit_num>
+  <Hit_id>gi|1622847792|ref|XR_003720917.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca mulatta DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, misc_RNA</Hit_def>
+  <Hit_accession>XR_003720917</Hit_accession>
+  <Hit_len>7116</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1005</Hsp_hit-from>
+      <Hsp_hit-to>1113</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>75</Hit_num>
+  <Hit_id>gi|1743144116|ref|XM_030821730.1|</Hit_id>
+  <Hit_def>PREDICTED: Nomascus leucogenys DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_030821730</Hit_accession>
+  <Hit_len>7926</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>947</Hsp_hit-from>
+      <Hsp_hit-to>1055</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTTAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>76</Hit_num>
+  <Hit_id>gi|2309342732|ref|XM_050747791.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca thibetana thibetana DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_050747791</Hit_accession>
+  <Hit_len>7764</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>814</Hsp_hit-from>
+      <Hsp_hit-to>922</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>77</Hit_num>
+  <Hit_id>gi|2978587869|ref|XM_074008492.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca fascicularis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X6, mRNA</Hit_def>
+  <Hit_accession>XM_074008492</Hit_accession>
+  <Hit_len>4623</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>845</Hsp_hit-from>
+      <Hsp_hit-to>953</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>78</Hit_num>
+  <Hit_id>gi|795146545|ref|XM_011982217.1|</Hit_id>
+  <Hit_def>PREDICTED: Mandrillus leucophaeus polymerase (DNA directed), epsilon, catalytic subunit (POLE), transcript variant X3, mRNA</Hit_def>
+  <Hit_accession>XM_011982217</Hit_accession>
+  <Hit_len>7654</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>656</Hsp_hit-from>
+      <Hsp_hit-to>764</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>79</Hit_num>
+  <Hit_id>gi|2978587864|ref|XM_045366244.3|</Hit_id>
+  <Hit_def>PREDICTED: Macaca fascicularis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_045366244</Hit_accession>
+  <Hit_len>7551</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>845</Hsp_hit-from>
+      <Hsp_hit-to>953</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>80</Hit_num>
+  <Hit_id>gi|2978587867|ref|XM_074008491.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca fascicularis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X5, mRNA</Hit_def>
+  <Hit_accession>XM_074008491</Hit_accession>
+  <Hit_len>4689</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>845</Hsp_hit-from>
+      <Hsp_hit-to>953</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>81</Hit_num>
+  <Hit_id>gi|2898498773|ref|XM_071070722.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca nemestrina DNA polymerase epsilon, catalytic subunit (LOC105490588), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_071070722</Hit_accession>
+  <Hit_len>7789</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>852</Hsp_hit-from>
+      <Hsp_hit-to>960</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>82</Hit_num>
+  <Hit_id>gi|1622847796|ref|XR_003720920.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca mulatta DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X6, misc_RNA</Hit_def>
+  <Hit_accession>XR_003720920</Hit_accession>
+  <Hit_len>6746</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1005</Hsp_hit-from>
+      <Hsp_hit-to>1113</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>83</Hit_num>
+  <Hit_id>gi|2898498777|ref|XM_071070723.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca nemestrina DNA polymerase epsilon, catalytic subunit (LOC105490588), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_071070723</Hit_accession>
+  <Hit_len>7775</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>838</Hsp_hit-from>
+      <Hsp_hit-to>946</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>84</Hit_num>
+  <Hit_id>gi|1622847793|ref|XR_003720918.1|</Hit_id>
+  <Hit_def>PREDICTED: Macaca mulatta DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, misc_RNA</Hit_def>
+  <Hit_accession>XR_003720918</Hit_accession>
+  <Hit_len>7138</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1005</Hsp_hit-from>
+      <Hsp_hit-to>1113</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>85</Hit_num>
+  <Hit_id>gi|2552990338|ref|XM_058425171.1|</Hit_id>
+  <Hit_def>PREDICTED: Hylobates moloch DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_058425171</Hit_accession>
+  <Hit_len>5916</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>842</Hsp_hit-from>
+      <Hsp_hit-to>950</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTTAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>86</Hit_num>
+  <Hit_id>gi|795423554|ref|XR_001020315.1|</Hit_id>
+  <Hit_def>PREDICTED: Cercocebus atys polymerase (DNA directed), epsilon, catalytic subunit (POLE), transcript variant X2, misc_RNA</Hit_def>
+  <Hit_accession>XR_001020315</Hit_accession>
+  <Hit_len>6562</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>1003</Hsp_hit-from>
+      <Hsp_hit-to>1111</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>87</Hit_num>
+  <Hit_id>gi|1411090754|ref|XM_025400926.1|</Hit_id>
+  <Hit_def>PREDICTED: Theropithecus gelada DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_025400926</Hit_accession>
+  <Hit_len>7442</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.30981e-43</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>728</Hsp_hit-from>
+      <Hsp_hit-to>836</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>107</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCGTTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>88</Hit_num>
+  <Hit_id>gi|1335187172|ref|XM_006106195.3|</Hit_id>
+  <Hit_def>PREDICTED: Myotis lucifugus DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_006106195</Hit_accession>
+  <Hit_len>7612</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>811</Hsp_hit-from>
+      <Hsp_hit-to>919</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>89</Hit_num>
+  <Hit_id>gi|1327804105|ref|XM_003792885.3|</Hit_id>
+  <Hit_def>PREDICTED: Otolemur garnettii DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_003792885</Hit_accession>
+  <Hit_len>7088</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>802</Hsp_hit-from>
+      <Hsp_hit-to>910</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCTCTCAAGTTTCCTGATCCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||| ||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>90</Hit_num>
+  <Hit_id>gi|2441760751|ref|XM_053587548.1|</Hit_id>
+  <Hit_def>PREDICTED: Nycticebus coucang DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_053587548</Hit_accession>
+  <Hit_len>7904</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>859</Hsp_hit-from>
+      <Hsp_hit-to>967</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCTCTCAAGTTTCCTGATCCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||| ||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>91</Hit_num>
+  <Hit_id>gi|2441760755|ref|XM_053587551.1|</Hit_id>
+  <Hit_def>PREDICTED: Nycticebus coucang DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, mRNA</Hit_def>
+  <Hit_accession>XM_053587551</Hit_accession>
+  <Hit_len>7988</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>942</Hsp_hit-from>
+      <Hsp_hit-to>1050</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCTCTCAAGTTTCCTGATCCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||| ||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>92</Hit_num>
+  <Hit_id>gi|2579778652|ref|XM_059675862.1|</Hit_id>
+  <Hit_def>PREDICTED: Myotis daubentonii DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_059675862</Hit_accession>
+  <Hit_len>7667</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>922</Hsp_hit-from>
+      <Hsp_hit-to>1030</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>93</Hit_num>
+  <Hit_id>gi|2445271788|ref|XM_053669691.1|</Hit_id>
+  <Hit_def>PREDICTED: Artibeus jamaicensis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_053669691</Hit_accession>
+  <Hit_len>8035</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>822</Hsp_hit-from>
+      <Hsp_hit-to>930</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>94</Hit_num>
+  <Hit_id>gi|2870530715|ref|XM_070399539.1|</Hit_id>
+  <Hit_def>PREDICTED: Myotis yumanensis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_070399539</Hit_accession>
+  <Hit_len>7607</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>817</Hsp_hit-from>
+      <Hsp_hit-to>925</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>95</Hit_num>
+  <Hit_id>gi|2466559548|ref|XM_054594239.1|</Hit_id>
+  <Hit_def>PREDICTED: Pteronotus mesoamericanus DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_054594239</Hit_accession>
+  <Hit_len>6858</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>796</Hsp_hit-from>
+      <Hsp_hit-to>904</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>96</Hit_num>
+  <Hit_id>gi|2472435211|ref|XM_008157235.3|</Hit_id>
+  <Hit_def>PREDICTED: Eptesicus fuscus DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_008157235</Hit_accession>
+  <Hit_len>7417</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>823</Hsp_hit-from>
+      <Hsp_hit-to>931</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCTCTCAAGTTTCCTGATGCTGAGACGGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>97</Hit_num>
+  <Hit_id>gi|946779454|ref|XM_005873258.2|</Hit_id>
+  <Hit_def>PREDICTED: Myotis brandtii polymerase (DNA directed), epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_005873258</Hit_accession>
+  <Hit_len>7513</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>736</Hsp_hit-from>
+      <Hsp_hit-to>844</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>98</Hit_num>
+  <Hit_id>gi|2676496961|ref|XM_063083109.1|</Hit_id>
+  <Hit_def>PREDICTED: Cynocephalus volans DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_063083109</Hit_accession>
+  <Hit_len>7148</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>820</Hsp_hit-from>
+      <Hsp_hit-to>928</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAATTGCCCCTCAAGTTTCCTGATGCGGAGACAGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>99</Hit_num>
+  <Hit_id>gi|667252141|ref|XM_008566169.1|</Hit_id>
+  <Hit_def>PREDICTED: Galeopterus variegatus polymerase (DNA directed), epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_008566169</Hit_accession>
+  <Hit_len>7056</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>701</Hsp_hit-from>
+      <Hsp_hit-to>809</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAATTGCCCCTCAAGTTTCCTGATGCGGAGACAGACCAGATTATGATGATTTCCTACATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>100</Hit_num>
+  <Hit_id>gi|2445271784|ref|XM_037161062.2|</Hit_id>
+  <Hit_def>PREDICTED: Artibeus jamaicensis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_037161062</Hit_accession>
+  <Hit_len>8038</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>822</Hsp_hit-from>
+      <Hsp_hit-to>930</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>101</Hit_num>
+  <Hit_id>gi|1911208171|ref|XM_036303496.1|</Hit_id>
+  <Hit_def>PREDICTED: Myotis myotis DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_036303496</Hit_accession>
+  <Hit_len>9265</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>905</Hsp_hit-from>
+      <Hsp_hit-to>1013</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>102</Hit_num>
+  <Hit_id>gi|2870530713|ref|XM_070399538.1|</Hit_id>
+  <Hit_def>PREDICTED: Myotis yumanensis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_070399538</Hit_accession>
+  <Hit_len>7610</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>817</Hsp_hit-from>
+      <Hsp_hit-to>925</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>103</Hit_num>
+  <Hit_id>gi|2441760753|ref|XM_053587549.1|</Hit_id>
+  <Hit_def>PREDICTED: Nycticebus coucang DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_053587549</Hit_accession>
+  <Hit_len>7818</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>773</Hsp_hit-from>
+      <Hsp_hit-to>881</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCTCTCAAGTTTCCTGATCCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||| ||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>104</Hit_num>
+  <Hit_id>gi|2579778654|ref|XM_059675863.1|</Hit_id>
+  <Hit_def>PREDICTED: Myotis daubentonii DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_059675863</Hit_accession>
+  <Hit_len>7665</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.09395e-42</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>923</Hsp_hit-from>
+      <Hsp_hit-to>1031</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>105</Hit_num>
+  <Hit_id>gi|1834319511|ref|XM_010604245.3|</Hit_id>
+  <Hit_def>PREDICTED: Fukomys damarensis DNA polymerase epsilon, catalytic subunit (Pole), transcript variant X3, mRNA</Hit_def>
+  <Hit_accession>XM_010604245</Hit_accession>
+  <Hit_len>7587</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>182.092</Hsp_bit-score>
+      <Hsp_score>98</Hsp_score>
+      <Hsp_evalue>7.88302e-41</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>352</Hsp_query-to>
+      <Hsp_hit-from>961</Hsp_hit-from>
+      <Hsp_hit-to>1070</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGT</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAATTTCCTGATGCAGAGACGGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGGT</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||| ||||||||||| ||||| |||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>106</Hit_num>
+  <Hit_id>gi|1825853401|ref|XM_033220003.1|</Hit_id>
+  <Hit_def>PREDICTED: Trachypithecus francoisi DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_033220003</Hit_accession>
+  <Hit_len>7837</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>847</Hsp_hit-from>
+      <Hsp_hit-to>955</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAATTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGGTGATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| | ||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>107</Hit_num>
+  <Hit_id>gi|1834319509|ref|XM_010604243.3|</Hit_id>
+  <Hit_def>PREDICTED: Fukomys damarensis DNA polymerase epsilon, catalytic subunit (Pole), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_010604243</Hit_accession>
+  <Hit_len>7698</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>961</Hsp_hit-from>
+      <Hsp_hit-to>1069</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAATTTCCTGATGCAGAGACGGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||| ||||||||||| ||||| ||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>108</Hit_num>
+  <Hit_id>gi|2555171256|ref|XM_058531172.1|</Hit_id>
+  <Hit_def>PREDICTED: Diceros bicornis minor DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, mRNA</Hit_def>
+  <Hit_accession>XM_058531172</Hit_accession>
+  <Hit_len>6803</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>825</Hsp_hit-from>
+      <Hsp_hit-to>933</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGTCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||| ||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>109</Hit_num>
+  <Hit_id>gi|2177209091|ref|XM_045844639.1|</Hit_id>
+  <Hit_def>PREDICTED: Phyllostomus hastatus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_045844639</Hit_accession>
+  <Hit_len>8068</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>829</Hsp_hit-from>
+      <Hsp_hit-to>937</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>110</Hit_num>
+  <Hit_id>gi|1834319510|ref|XM_010604244.3|</Hit_id>
+  <Hit_def>PREDICTED: Fukomys damarensis DNA polymerase epsilon, catalytic subunit (Pole), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_010604244</Hit_accession>
+  <Hit_len>7695</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>961</Hsp_hit-from>
+      <Hsp_hit-to>1069</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAATTTCCTGATGCAGAGACGGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||| ||||||||||| ||||| ||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>111</Hit_num>
+  <Hit_id>gi|1825853404|ref|XR_004439476.1|</Hit_id>
+  <Hit_def>PREDICTED: Trachypithecus francoisi DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X3, misc_RNA</Hit_def>
+  <Hit_accession>XR_004439476</Hit_accession>
+  <Hit_len>6406</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>847</Hsp_hit-from>
+      <Hsp_hit-to>955</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAATTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGGTGATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| | ||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>112</Hit_num>
+  <Hit_id>gi|2555171252|ref|XM_058531170.1|</Hit_id>
+  <Hit_def>PREDICTED: Diceros bicornis minor DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_058531170</Hit_accession>
+  <Hit_len>7187</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>825</Hsp_hit-from>
+      <Hsp_hit-to>933</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGTCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||| ||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>113</Hit_num>
+  <Hit_id>gi|2555171254|ref|XM_058531171.1|</Hit_id>
+  <Hit_def>PREDICTED: Diceros bicornis minor DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_058531171</Hit_accession>
+  <Hit_len>7145</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>825</Hsp_hit-from>
+      <Hsp_hit-to>933</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGTCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||| ||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>114</Hit_num>
+  <Hit_id>gi|2177209089|ref|XM_045844629.1|</Hit_id>
+  <Hit_def>PREDICTED: Phyllostomus hastatus DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_045844629</Hit_accession>
+  <Hit_len>8071</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>829</Hsp_hit-from>
+      <Hsp_hit-to>937</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>115</Hit_num>
+  <Hit_id>gi|2555171260|ref|XM_058531175.1|</Hit_id>
+  <Hit_def>PREDICTED: Diceros bicornis minor DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X5, mRNA</Hit_def>
+  <Hit_accession>XM_058531175</Hit_accession>
+  <Hit_len>6677</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>825</Hsp_hit-from>
+      <Hsp_hit-to>933</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGTCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||| ||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>116</Hit_num>
+  <Hit_id>gi|1825853403|ref|XR_004439475.1|</Hit_id>
+  <Hit_def>PREDICTED: Trachypithecus francoisi DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, misc_RNA</Hit_def>
+  <Hit_accession>XR_004439475</Hit_accession>
+  <Hit_len>7769</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>847</Hsp_hit-from>
+      <Hsp_hit-to>955</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAATTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGGTGATGATGATTTCCTACATGATCGACGGCCAGG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| | ||||||||||||||||||||||| |||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>117</Hit_num>
+  <Hit_id>gi|3037549006|ref|XM_075996398.1|</Hit_id>
+  <Hit_def>PREDICTED: Microcebus murinus DNA polymerase epsilon, catalytic subunit (POLE), mRNA</Hit_def>
+  <Hit_accession>XM_075996398</Hit_accession>
+  <Hit_len>7156</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>856</Hsp_hit-from>
+      <Hsp_hit-to>964</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCTCTCAAGTTTCCTGACGCCGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||| |||||||||||||| || ||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>118</Hit_num>
+  <Hit_id>gi|1927030181|ref|XM_037051824.1|</Hit_id>
+  <Hit_def>PREDICTED: Sturnira hondurensis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X2, mRNA</Hit_def>
+  <Hit_accession>XM_037051824</Hit_accession>
+  <Hit_len>7364</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>827</Hsp_hit-from>
+      <Hsp_hit-to>935</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>119</Hit_num>
+  <Hit_id>gi|2555171258|ref|XM_058531173.1|</Hit_id>
+  <Hit_def>PREDICTED: Diceros bicornis minor DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X4, mRNA</Hit_def>
+  <Hit_accession>XM_058531173</Hit_accession>
+  <Hit_len>6761</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>825</Hsp_hit-from>
+      <Hsp_hit-to>933</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGTCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||| ||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>120</Hit_num>
+  <Hit_id>gi|1927030179|ref|XM_037051823.1|</Hit_id>
+  <Hit_def>PREDICTED: Sturnira hondurensis DNA polymerase epsilon, catalytic subunit (POLE), transcript variant X1, mRNA</Hit_def>
+  <Hit_accession>XM_037051823</Hit_accession>
+  <Hit_len>7367</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>2.83524e-40</Hsp_evalue>
+      <Hsp_query-from>243</Hsp_query-from>
+      <Hsp_query-to>351</Hsp_query-to>
+      <Hsp_hit-from>827</Hsp_hit-from>
+      <Hsp_hit-to>935</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACGACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACAGACCAGATTATGATGATTTCCTACATGATCGATGGCCAGG</Hsp_qseq>
+      <Hsp_hseq>GACCCTGTGGTTTTGGCATTTGACATTGAGACAACCAAACTGCCCCTCAAGTTTCCTGATGCTGAGACTGACCAGATTATGATGATTTCCTATATGATTGATGGCCAGG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||| ||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>117722725</Statistics_db-num>
+      <Statistics_db-len>917416453251</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.46</Statistics_kappa>
+      <Statistics_lambda>1.28</Statistics_lambda>
+      <Statistics_entropy>0.85</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
